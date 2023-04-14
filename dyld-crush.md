@@ -1,14 +1,16 @@
-issue:
-Players with iOS system versions 12 and below experience crashes when trying to enter the game.
+Issue:<br>
+Players with iOS system version 12 and below experience crashes when trying to enter the game.
 
-log:
+Log:<br>
 dyld: Library not loaded: /System/Library/Frameworks/SwiftUI.framework/SwiftUI
  Referenced from: /var/containers/Bundle/Application/69A4256B-876F-4923-8247-68F291A8F3CB/appstore.app/appstore
  Reason: image not found
 Message from debugger: Terminated due to signal 6
 
-fix:
-refer: https://developer.apple.com/forums/thread/126506
+Fix:<br>
+Reference link: <br>
+https://developer.apple.com/forums/thread/126506
+
 Solution:
 1. In the Xcode Project navigator, select your project file (blue Xcode icon, topmost in the tree).
 2. In the editor that opens, ensure your app target is selected (or whichever target you're using SwiftUI from).
