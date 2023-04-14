@@ -5,3 +5,5 @@
 `ssh-add --apple-use-keychain ~/.ssh/id_ed25519` or `ssh-add -K ~/.ssh/id_ed25519`
 
 `pbcopy < ~/.ssh/id_ed25519.pub`
+
+For more details, please reference https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
