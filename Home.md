@@ -1,12 +1,17 @@
-Welcome to the fancyWiki!
+Welcome to the FancyWiki!
 
 This is my personal wiki guide, aimed at reducing cognitive load and providing quick references for common tasks that can be looked up as needed.
 
 ## Xcode & iOS
-* [accessories](https://github.com/fancyfsz/fancyWiki/wiki/Xcode-peripherals-or-accessories)
+* [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Xcode-peripherals-or-accessories)
+* [dyld-crush](https://github.com/fancyfsz/FancyWiki/wiki/dyld-crush)
 ## Windows
-* [DotNetVersionIssue](https://github.com/fancyfsz/fancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
+* [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
+* [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
 ## Unity
-* [accessories](https://github.com/fancyfsz/fancyWiki/wiki/Unity-peripherals-or-accessories)
+* [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Unity-peripherals-or-accessories)
 ## Git
-* [pull.ff](https://github.com/fancyfsz/fancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
+* [pull.ff](https://github.com/fancyfsz/FancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
+* [repoSize](https://github.com/fancyfsz/FancyWiki/wiki/How-to-check-the-size-of-a-GitHub-repository?)
+## Jenkins
+* [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
