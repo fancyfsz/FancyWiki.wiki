@@ -2,6 +2,8 @@ Welcome to the FancyWiki!
 
 This is my personal wiki guide, aimed at reducing cognitive load and providing quick references for common tasks that can be looked up as needed.
 
+## Math
+* [vector](https://github.com/fancyfsz/FancyWiki/wiki/Vector)
 ## Xcode & iOS
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Xcode-peripherals-or-accessories)
 * [dyld-crush](https://github.com/fancyfsz/FancyWiki/wiki/dyld-crush)
