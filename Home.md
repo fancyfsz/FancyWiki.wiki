@@ -7,6 +7,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 ## Xcode & iOS
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Xcode-peripherals-or-accessories)
 * [dyld-crush](https://github.com/fancyfsz/FancyWiki/wiki/dyld-crush)
+* [CFBundleVersion](https://github.com/fancyfsz/FancyWiki/wiki/manage-multiple-targets-bundle-version)
 ## Windows
 * [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
