@@ -1,5 +1,7 @@
-Welcome to the FancyWiki!
 
+<img src="https://user-images.githubusercontent.com/16755699/232059740-0e215d32-5a94-475b-89a3-bcc1d227d667.png" alt="Image" width="125" height="125"/>
+
+Welcome to the FancyWiki!<br>
 This is my personal wiki guide, aimed at reducing cognitive load and providing quick references for common tasks that can be looked up as needed.
 
 ## Math
