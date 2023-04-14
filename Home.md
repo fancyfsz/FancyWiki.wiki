@@ -12,6 +12,6 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Unity-peripherals-or-accessories)
 ## Git
 * [pull.ff](https://github.com/fancyfsz/FancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
-* [repoSize](https://github.com/fancyfsz/FancyWiki/wiki/How-to-check-the-size-of-a-GitHub-repository?)
+* [repoSize](https://github.com/fancyfsz/FancyWiki/wiki/CheckGithubRepoSize)
 ## Jenkins
 * [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
