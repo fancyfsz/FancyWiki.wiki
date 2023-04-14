@@ -8,7 +8,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Xcode-peripherals-or-accessories)
 * [dyld-crush](https://github.com/fancyfsz/FancyWiki/wiki/dyld-crush)
 * [CFBundleVersion](https://github.com/fancyfsz/FancyWiki/wiki/manage-multiple-targets-bundle-version)
-* [Timestamp](https://github.com/fancyfsz/FancyWiki/wiki/get-timestamp-use-with-oc-and-swift)
+* [Timestamp](https://github.com/fancyfsz/FancyWiki/wiki/get-timestamp-with-oc-and-swift)
 ## Windows
 * [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
