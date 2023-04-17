@@ -18,6 +18,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 ## MacOS
 * [Security&Privacy](https://github.com/fancyfsz/FancyWiki/wiki/MacOS[Security&Privacy])
 * [ssh-key](https://github.com/fancyfsz/FancyWiki/wiki/How-to-add-ssh-key)
+* [sshd-keygen-wrapper](https://github.com/fancyfsz/FancyWiki/wiki/fix-operation-not-permitted)
 ## Unity
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Unity-peripherals-or-accessories)
 ## Git
