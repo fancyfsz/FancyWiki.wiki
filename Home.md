@@ -6,6 +6,8 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 
 ## Math
 * [vector](https://github.com/fancyfsz/FancyWiki/wiki/Vector)
+## Android
+* [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Android-peripherals-or-accessories)
 ## Xcode & iOS
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Xcode-peripherals-or-accessories)
 * [dyld-crush](https://github.com/fancyfsz/FancyWiki/wiki/dyld-crush)
