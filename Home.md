@@ -18,6 +18,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
 * [NU issues](https://github.com/fancyfsz/FancyWiki/wiki/NU-issues)
+* [nuget](https://github.com/fancyfsz/FancyWiki/wiki/nuget)
 ## MacOS
 * [Security&Privacy](https://github.com/fancyfsz/FancyWiki/wiki/MacOS[Security&Privacy])
 * [ssh-key](https://github.com/fancyfsz/FancyWiki/wiki/How-to-add-ssh-key)
