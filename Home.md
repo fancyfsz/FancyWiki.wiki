@@ -26,6 +26,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 ## Unity
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Unity-peripherals-or-accessories)
 ## Git
+* [basic-config](https://github.com/fancyfsz/FancyWiki/wiki/git-basic-config)
 * [pull.ff](https://github.com/fancyfsz/FancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
 * [repoSize](https://github.com/fancyfsz/FancyWiki/wiki/CheckGithubRepoSize)
 * [git rebase -i](https://github.com/fancyfsz/FancyWiki/wiki/MergeContinuousCommits)
