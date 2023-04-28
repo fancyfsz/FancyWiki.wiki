@@ -14,6 +14,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [CFBundleVersion](https://github.com/fancyfsz/FancyWiki/wiki/manage-multiple-targets-bundle-version)
 * [Timestamp](https://github.com/fancyfsz/FancyWiki/wiki/get-timestamp-with-oc-and-swift)
 * [xcodebuild](https://github.com/fancyfsz/FancyWiki/wiki/xcodebuild-toolchains)
+* [cocoapods](https://github.com/fancyfsz/FancyWiki/wiki/cocoapods)
 ## Windows
 * [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
