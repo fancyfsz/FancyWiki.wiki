@@ -35,3 +35,6 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
 ## SDK
 [commonly used](https://github.com/fancyfsz/FancyWiki/wiki/commonly-used-sdks)
+## DevOps
+* [introduction](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-intro)
+* [accessories](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-peripherals-or-accessories)
