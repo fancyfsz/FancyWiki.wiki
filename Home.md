@@ -26,6 +26,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [sshd-keygen-wrapper](https://github.com/fancyfsz/FancyWiki/wiki/fix-operation-not-permitted)
 ## Unity
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Unity-peripherals-or-accessories)
+* [c#](https://github.com/fancyfsz/FancyWiki/wiki/c#)
 ## Git
 * [basic-config](https://github.com/fancyfsz/FancyWiki/wiki/git-basic-config)
 * [pull.ff](https://github.com/fancyfsz/FancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
