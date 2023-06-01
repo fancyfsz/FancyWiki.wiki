@@ -1,0 +1,5 @@
+fatal error: module file '/Users/mac/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/1EOKDCI14Q882/Foundation-A3SOD99KJ0S9.pcm' is out of date and needs to be rebuilt: signature mismatch
+> pcm out of date and needs to be rebuilt: signature mismatch
+
+fatal error: file '/Users/mac/Library/Developer/Xcode/DerivedData/Unity-iPhone-crhbypvizsjrrydjjaolhkmjhduq/Build/Intermediates.noindex/ArchiveIntermediates/Unity-iPhone/IntermediateBuildFilesPath/GeneratedModuleMaps-iphoneos/GoogleSignIn.modulemap' has been modified since the precompiled header '/Users/mac/Library/Developer/Xcode/DerivedData/Unity-iPhone-dymdhhaksztyzbbtrpsafetpzhki/Build/Intermediates.noindex/ArchiveIntermediates/Unity-iPhone/PrecompiledHeaders/SharedPrecompiledHeaders/2617105807572648176/Prefix.pch.gch' was built: mtime changed (was 1685509928, now 1685525296)
+> some file has been modified since the precomiled header some pch file was built: mtime changed
