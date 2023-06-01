@@ -16,6 +16,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [xcodebuild](https://github.com/fancyfsz/FancyWiki/wiki/xcodebuild-toolchains)
 * [cocoapods](https://github.com/fancyfsz/FancyWiki/wiki/cocoapods)
 * [xcode-select](https://github.com/fancyfsz/FancyWiki/wiki/xcode-select)
+* [xcode-archive-errors](https://github.com/fancyfsz/FancyWiki/wiki/xcode-archive-errors)
 ## Windows
 * [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
