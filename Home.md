@@ -17,6 +17,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [cocoapods](https://github.com/fancyfsz/FancyWiki/wiki/cocoapods)
 * [xcode-select](https://github.com/fancyfsz/FancyWiki/wiki/xcode-select)
 * [xcode-archive-errors](https://github.com/fancyfsz/FancyWiki/wiki/xcode-archive-errors)
+* [adhoc-ipa-install-failed](https://github.com/fancyfsz/FancyWiki/wiki/adhoc-ipa-install-failed)
 ## Windows
 * [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
