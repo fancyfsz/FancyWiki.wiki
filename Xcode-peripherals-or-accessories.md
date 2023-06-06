@@ -7,3 +7,9 @@ Provisioning Profile Path:<br> ~/Library/MobileDevice/Provisioning Profiles/
 Example of viewing the content of a .mobileprovision file:<br>
 security cms -D -i example.mobileprovision |  grep -A40 "Entitlements" <br>
 grep UUID -A1 -a example.mobileprovision
+
+SwiftFormat 参考链接：https://juejin.cn/post/7019111525759582215
+```
+1. brew install swiftformat
+2. brew install --cask swiftformat-for-xcode
+3. open SwiftFormat For Xcode.app
