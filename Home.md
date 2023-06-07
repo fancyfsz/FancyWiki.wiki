@@ -43,4 +43,5 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [introduction](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-intro)
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-peripherals-or-accessories)
 ## SEO
+* [abbr](https://github.com/fancyfsz/FancyWiki/wiki/seo-abbr-related)
 * [google-app-indexing](https://github.com/fancyfsz/FancyWiki/wiki/google-app-indexing)
