@@ -6,4 +6,5 @@ https://www.smashingmagazine.com/2017/01/case-study-app-indexing-google-worth-th
 https://searchengineland.com/smx-advanced-recap-advanced-google-app-deep-linking-253134 <br>
 关于HOW的<br>
 https://developer.android.com/training/app-links <br>
-https://developer.apple.com/ios/universal-links/
+https://developer.apple.com/ios/universal-links/ <br>
+https://abhimuralidharan.medium.com/universal-links-in-ios-79c4ee038272 <br>
