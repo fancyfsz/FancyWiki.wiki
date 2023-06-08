@@ -4,6 +4,8 @@
 Welcome to the FancyWiki!<br>
 This is my personal wiki guide, aimed at reducing cognitive load and providing quick references for common tasks that can be looked up as needed.
 
+## Programming Languages
+* [Python](https://github.com/fancyfsz/FancyWiki/wiki/Python)
 ## Math
 * [vector](https://github.com/fancyfsz/FancyWiki/wiki/Vector)
 ## Android
