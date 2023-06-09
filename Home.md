@@ -10,7 +10,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [vector](https://github.com/fancyfsz/FancyWiki/wiki/Vector)
 ## Android
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Android-peripherals-or-accessories)
-* [google play billing](https://github.com/fancyfsz/FancyWiki/wiki/google play billing)
+* [google play billing](https://github.com/fancyfsz/FancyWiki/wiki/google-play-billing)
 ## Xcode & iOS
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/Xcode-peripherals-or-accessories)
 * [dyld-crush](https://github.com/fancyfsz/FancyWiki/wiki/dyld-crush)
