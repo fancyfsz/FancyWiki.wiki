@@ -6,6 +6,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 
 ## Programming Languages
 * [Python](https://github.com/fancyfsz/FancyWiki/wiki/Python)
+* [Shell](https://github.com/fancyfsz/FancyWiki/wiki/Shell)
 ## Math
 * [vector](https://github.com/fancyfsz/FancyWiki/wiki/Vector)
 ## Android
