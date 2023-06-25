@@ -1,7 +1,9 @@
 Xcode all release versions can be obtained from the following address: <br> https://xcodereleases.com/
 
 Xcode iOS device support files can be obtained from the following GitHub repository: <br>https://github.com/iGhibli/iOS-DeviceSupport<br>
-https://github.com/filsv/iOSDeviceSupport [更新的更及时]
+https://github.com/filsv/iOSDeviceSupport [更新的更及时]<br>
+
+DeviceSupport Path:<br>/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/DeviceSupport<br>
 
 Provisioning Profile Path:<br> ~/Library/MobileDevice/Provisioning Profiles/
 
@@ -14,3 +16,4 @@ SwiftFormat 参考链接：https://juejin.cn/post/7019111525759582215
 1. brew install swiftformat
 2. brew install --cask swiftformat-for-xcode
 3. open SwiftFormat For Xcode.app
+```
