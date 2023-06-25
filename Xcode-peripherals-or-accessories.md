@@ -1,6 +1,7 @@
 Xcode all release versions can be obtained from the following address: <br> https://xcodereleases.com/
 
-Xcode iOS device support files can be obtained from the following GitHub repository: <br>https://github.com/iGhibli/iOS-DeviceSupport
+Xcode iOS device support files can be obtained from the following GitHub repository: <br>https://github.com/iGhibli/iOS-DeviceSupport<br>
+https://github.com/filsv/iOSDeviceSupport [更新的更及时]
 
 Provisioning Profile Path:<br> ~/Library/MobileDevice/Provisioning Profiles/
 
