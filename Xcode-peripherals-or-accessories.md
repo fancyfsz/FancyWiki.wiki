@@ -20,3 +20,6 @@ SwiftFormat 参考链接：https://juejin.cn/post/7019111525759582215
 
 Invalid code signature problem<br>
 Settings -> General -> Device Management and "trust" yourself as developer.<br>
+
+Missing package product<br>
+Reopen your Xcode, then `File -> Packages -> Reset Package Caches`<br>
