@@ -18,6 +18,9 @@ SwiftFormat 参考链接：https://juejin.cn/post/7019111525759582215
 3. open SwiftFormat For Xcode.app
 ```
 
+XCFormat 参考链接：https://juejin.cn/post/6844904068733894670<br>
+`Xcode -> Xcode Extensions` find XCFormat then install it.
+
 Invalid code signature problem<br>
 Settings -> General -> Device Management and "trust" yourself as developer.<br>
 
