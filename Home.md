@@ -4,6 +4,8 @@
 Welcome to the FancyWiki!<br>
 This is my personal wiki guide, aimed at reducing cognitive load and providing quick references for common tasks that can be looked up as needed.
 
+## Collection of The Best
+* [Collection of The Best](https://github.com/fancyfsz/FancyWiki/wiki/Collection-of-The-Best)
 ## Programming Languages
 * [Swift](https://github.com/fancyfsz/FancyWiki/wiki/Swift)
 * [Python](https://github.com/fancyfsz/FancyWiki/wiki/Python)
