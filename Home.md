@@ -41,6 +41,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [c#](https://github.com/fancyfsz/FancyWiki/wiki/CSharp)
 * [plugins](https://github.com/fancyfsz/FancyWiki/wiki/Unity-Plugins)
 * [HotUpdate](https://github.com/fancyfsz/FancyWiki/wiki/Unity-HotUpdate)
+* [Pack](https://github.com/fancyfsz/FancyWiki/wiki/Unity-Pack)
 ## Git
 * [basic-config](https://github.com/fancyfsz/FancyWiki/wiki/git-basic-config)
 * [pull.ff](https://github.com/fancyfsz/FancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
