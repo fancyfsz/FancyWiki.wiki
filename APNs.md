@@ -31,3 +31,4 @@ cat cert.pem key.pem > ck.pem
 openssl s_client -connect gateway.sandbox.push.apple.com:2195 -cert cert.pem -key key.pem
 ```
 
+https://juejin.cn/post/6844903893592178696
