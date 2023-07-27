@@ -19,9 +19,18 @@ Apple Push Notification Service
 ```shell
 certP12FileName=$1
 keyP12FileName=$2
+needPassword=$3
 
 openssl pkcs12 -clcerts -nokeys -out cert.pem -in $certP12FileName
-openssl pkcs12 -nocerts -out key.pem -in $keyP12FileName
+if [[ "$needPassword" = true ]]; then
+	openssl pkcs12 -nocerts -out key.pem -in $keyP12FileName
+else
+# "Enter PEM pass phrase" because openssl doesn't want to output private key in clear text. The password is used to output encrypted private key
+# Below command can be used to output private key in clear text. No password is then asked.
+# -nodes stands for No DES, meaning OpenSSL won't encrypt the output
+	openssl pkcs12 -nocerts -nodes -out key.pem -in $keyP12FileName
+fi
+
 cat cert.pem key.pem > ck.pem
 ```
 
