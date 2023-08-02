@@ -5,7 +5,8 @@
 [启用并检查调试日志](https://dev.appsflyer.com/hc/docs/sdk-integration#debug-mode)<br>
 遇到的问题：即使设置了SetIsDebug为true, 在苹果的控制台还是看不见AppsFlyerSDK里面的日志。<br>
 [解决方案](https://github.com/AppsFlyerSDK/appsflyer-unity-plugin/issues/146)
-Native AppsFlyer logs were showing up in XCode but not in Console.app. In my case the problem was that I needed to activate "Include Info Messages" and "Include Debug Messages" in the "Action" menu of Console.app
+Native AppsFlyer logs were showing up in XCode but not in Console.app. In my case the problem was that I needed to activate "Include Info Messages" and "Include Debug Messages" in the "Action" menu of Console.app<br>
+CV值指的是ConversionValue
 1. <a href="https://www.appsflyer.com/glossary/skadnetwork/">SKAdNetwork (SKAN)</a>
 * Bugly
 * Facebook
