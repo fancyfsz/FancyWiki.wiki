@@ -7,6 +7,8 @@
 [解决方案](https://github.com/AppsFlyerSDK/appsflyer-unity-plugin/issues/146)
 Native AppsFlyer logs were showing up in XCode but not in Console.app. In my case the problem was that I needed to activate "Include Info Messages" and "Include Debug Messages" in the "Action" menu of Console.app<br>
 CV值指的是ConversionValue
+![AF_CV](./pic/AF_CV.png)
+
 1. <a href="https://www.appsflyer.com/glossary/skadnetwork/">SKAdNetwork (SKAN)</a>
 * Bugly
 * Facebook
