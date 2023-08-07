@@ -48,6 +48,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [pull.ff](https://github.com/fancyfsz/FancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
 * [repoSize](https://github.com/fancyfsz/FancyWiki/wiki/CheckGithubRepoSize)
 * [git rebase -i](https://github.com/fancyfsz/FancyWiki/wiki/MergeContinuousCommits)
+* [git cherry-pick](https://github.com/fancyfsz/FancyWiki/wiki/GitCherryPick)
 ## Jenkins
 * [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
 ## SDK
