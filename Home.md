@@ -60,3 +60,5 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 ## SEO
 * [abbr](https://github.com/fancyfsz/FancyWiki/wiki/seo-abbr-related)
 * [google-app-indexing](https://github.com/fancyfsz/FancyWiki/wiki/google-app-indexing)
+## Others
+* [pom](https://github.com/fancyfsz/FancyWiki/wiki/pom)
