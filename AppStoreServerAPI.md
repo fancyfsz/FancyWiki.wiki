@@ -28,3 +28,5 @@ payload部分的字段有`iss`即Issuer(这个每个App Store Connect主体下�
 > 有一个点需要注意一下： 按官方文档的意思，exp和iat的间隔不能超过60分钟否则就是无效的，如果你设置的间隔超过了60分钟，会报401的未授权错误。
 
 signature部分有很多第三方的开源库可以来操作，这里不再赘述。<br>
+
+[生成使用AppStoreServerAPI的JWT的python示例](.code/AppStoreServerAPIConnect.py)
