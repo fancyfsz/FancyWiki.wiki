@@ -29,4 +29,4 @@ payload部分的字段有`iss`即Issuer(这个每个App Store Connect主体下�
 
 signature部分有很多第三方的开源库可以来操作，这里不再赘述。<br>
 
-[生成使用AppStoreServerAPI的JWT的python示例](.code/AppStoreServerAPIConnect.py)
+[生成使用AppStoreServerAPI的JWT的python示例](./code/AppStoreServerAPIConnect.py)
