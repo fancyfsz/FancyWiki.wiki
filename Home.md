@@ -28,6 +28,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [adhoc-ipa-install-failed](https://github.com/fancyfsz/FancyWiki/wiki/adhoc-ipa-install-failed)
 * [iap](https://github.com/fancyfsz/FancyWiki/wiki/iap)
 * [APNs](https://github.com/fancyfsz/FancyWiki/wiki/APNs)
+* [AppStoreServerAPI](https://github.com/fancyfsz/FancyWiki/wiki/AppStoreServerAPI)
 ## Windows
 * [DotNetVersionIssue](https://github.com/fancyfsz/FancyWiki/wiki/"The-referenced-assembly-'version'-could-not-be-found."[.NET-development])
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
