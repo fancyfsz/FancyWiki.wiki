@@ -24,7 +24,77 @@ files=$(find . -name "*.cs")
 for file in "$files"; do
 	# 找到所有bom并原地替换成空串
 	sed -i "" 's/\xef\xbb\xbf//g' $file
-        # 检测含bom头的脚本并打印出来
+	# 检测含bom头的脚本并打印出来
 	# (head -c3 $file | LC_ALL=C grep -q $'\xef\xbb\xbf';)&& echo "$file"
 done
 ```
+
+含BOM头的Lua文件在加载时会失败，一个典型的报错如：
+
+`unexpected symbol near '<\239>'`
+
+我们可以写一个unity工具来批量处理它们：
+
+```c#
+using UnityEditor;
+using UnityEngine;
+using System.IO;
+
+public class RemoveBomWindow : EditorWindow
+{
+    private string inputFolderPath = "Assets"; // 默认为Assets文件夹
+    private string fileExtension = ".lua.txt"; // 要处理的文件后缀
+
+    [MenuItem("Custom/Remove BOM")]
+    public static void ShowWindow()
+    {
+        EditorWindow.GetWindow(typeof(RemoveBomWindow));
+    }
+
+    private void OnGUI()
+    {
+        GUILayout.Label("Remove BOM from Files", EditorStyles.boldLabel);
+
+        inputFolderPath = EditorGUILayout.TextField("Input Folder Path", inputFolderPath);
+        fileExtension = EditorGUILayout.TextField("File Extension", fileExtension);
+        
+        if (GUILayout.Button("Process Files"))
+        {
+            ProcessFiles();
+        }
+    }
+
+    private void ProcessFiles()
+    {
+        string[] files = Directory.GetFiles(inputFolderPath, "*" + fileExtension, SearchOption.AllDirectories);
+
+        foreach (string file in files)
+        {
+            RemoveBOMFromFile(file);
+        }
+
+        AssetDatabase.Refresh();
+        Debug.Log("BOM头已从所有" + fileExtension + "文件中移除。");
+    }
+
+    private void RemoveBOMFromFile(string filePath)
+    {
+        if (File.Exists(filePath))
+        {
+            byte[] fileData = File.ReadAllBytes(filePath);
+
+            if (fileData.Length >= 3 &&
+                fileData[0] == 0xEF && fileData[1] == 0xBB && fileData[2] == 0xBF)
+            {
+                byte[] newData = new byte[fileData.Length - 3];
+                System.Array.Copy(fileData, 3, newData, 0, newData.Length);
+
+                File.WriteAllBytes(filePath, newData);
+
+                Debug.Log("BOM头已经从文件 " + filePath + " 移除。");
+            }
+        }
+    }
+}
+```
+
