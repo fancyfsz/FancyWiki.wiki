@@ -45,6 +45,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [HotUpdate](https://github.com/fancyfsz/FancyWiki/wiki/Unity-HotUpdate)
 * [Pack](https://github.com/fancyfsz/FancyWiki/wiki/Unity-Pack)
 * [Log](https://github.com/fancyfsz/FancyWiki/wiki/Unity-Log)
+* [Cache-Server](https://github.com/fancyfsz/FancyWiki/wiki/Unity-Cache-Server)
 ## Git
 * [basic-config](https://github.com/fancyfsz/FancyWiki/wiki/git-basic-config)
 * [pull.ff](https://github.com/fancyfsz/FancyWiki/wiki/Pulling-without-specifying-how-to-reconcile-divergent-branches-is-discouraged)
