@@ -65,3 +65,4 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [google-app-indexing](https://github.com/fancyfsz/FancyWiki/wiki/google-app-indexing)
 ## Others
 * [bom](https://github.com/fancyfsz/FancyWiki/wiki/bom)
+* [i18n](https://github.com/fancyfsz/FancyWiki/wiki/i18n)
