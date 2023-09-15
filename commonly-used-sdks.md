@@ -14,7 +14,12 @@ CV值指的是ConversionValue
 * Facebook
 * Firebase
 * Google/AppStore
-* <a href="https://developers.google.cn/admob/unity/quick-start?hl=zh-cn">Unity Ads</a>
+* [AppIdSignIn](https://github.com/lupidan/apple-signin-unity/tree/master)
+
+Your app uses a third-party login service, but does not offer Sign in with Apple. Apps that use a third-party login service for account authentication need to offer Sign in with Apple to users as an equivalent option to provide the sign-in experience App Store users expect.
+> 注意如果App需要在Apple Store上架并提供了第三方的登陆服务，则按照`Guideline 4.8 - Design - Sign in with Apple`的要求必须也提供AppId的登陆方式。
+
+* [Unity Ads](https://developers.google.cn/admob/unity/quick-start?hl=zh-cn)
 
 > Google 移动广告 SDK 有时会在与 Unity 主线程不同的线程上引发事件。在与从 Google 移动广告 SDK 分派的事件中的 Unity 对象互动时，这可能会导致问题。如需解决此问题，您可能需要添加代码，以将移动广告 SDK 事件与 Unity 主线程同步。如果您希望移动广告 SDK 为您处理此线程问题，请将 MobileAds.RaiseAdEventsOnUnityMainThread 设置为 true。这会强制移动广告 SDK 引发 Unity 主线程上的所有事件和回调。
 ```c#
