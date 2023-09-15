@@ -55,7 +55,8 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 ## Jenkins
 * [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
 ## SDK
-[commonly used](https://github.com/fancyfsz/FancyWiki/wiki/commonly-used-sdks)
+* [commonly used](https://github.com/fancyfsz/FancyWiki/wiki/commonly-used-sdks)
+* [publishing](https://github.com/fancyfsz/FancyWiki/wiki/publishing)
 ## DevOps
 * [introduction](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-intro)
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-peripherals-or-accessories)
