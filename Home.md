@@ -53,6 +53,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [git rebase -i](https://github.com/fancyfsz/FancyWiki/wiki/MergeContinuousCommits)
 * [git cherry-pick](https://github.com/fancyfsz/FancyWiki/wiki/GitCherryPick)
 * [git branch -r --contains COMMIT_ID](https://github.com/fancyfsz/FancyWiki/wiki/GitWhichBranchContainsCommitId)
+* [git diff --name-only --cached](https://github.com/fancyfsz/FancyWiki/wiki/GitDiffNameOnlyCached)
 ## Jenkins
 * [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
 ## SDK
