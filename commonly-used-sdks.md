@@ -12,7 +12,7 @@ CV值指的是ConversionValue
 1. <a href="https://www.appsflyer.com/glossary/skadnetwork/">SKAdNetwork (SKAN)</a>
 * Bugly
 * Facebook
-* [Firebase](https://firebase.google.com/download/unity)
+* [Firebase](https://firebase.google.com/docs/unity/setup)
 * Google/AppStore
 * [AppIdSignIn](https://github.com/lupidan/apple-signin-unity/tree/master)
 
