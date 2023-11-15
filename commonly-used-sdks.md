@@ -1,6 +1,8 @@
 * AIHelp
 * <a href="https://www.appsflyer.com">AppsFlyer</a>
 > AppsFlyer is a SaaS mobile marketing analytics and attribution platform.<br>
+
+[下载链接](https://github.com/AppsFlyerSDK/appsflyer-unity-plugin/releases)<br>
 [文档](https://dev.appsflyer.com/hc/docs)<br>
 [启用并检查调试日志](https://dev.appsflyer.com/hc/docs/sdk-integration#debug-mode)<br>
 遇到的问题：即使设置了SetIsDebug为true, 在苹果的控制台还是看不见AppsFlyerSDK里面的日志。<br>
