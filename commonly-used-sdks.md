@@ -15,6 +15,21 @@ CV值指的是ConversionValue
 * Bugly
 * [Facebook](https://developers.facebook.com/docs/unity/)
 * [Firebase](https://firebase.google.com/docs/unity/setup)
+> `SHA1`值的填写
+实时测试事件埋点，在Firebase Console的Analytics页签下的DebugView里面可以看。
+
+Android开启设备调试
+```shell
+adb shell setprop debug.firebase.analytics.app [your applicationId]
+adb shell setprop log.tag.FA VERBOSE
+adb shell setprop log.tag.FA-SVC VERBOSE
+adb logcat -v time -s FA FA-SVC
+```
+Android关闭设备调试
+```shell
+adb shell setprop debug.firebase.analytics.app .none.
+```
+
 * Google/AppStore
 * [AppIdSignIn](https://github.com/lupidan/apple-signin-unity/tree/master)
 
