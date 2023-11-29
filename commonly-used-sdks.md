@@ -17,7 +17,7 @@ CV值指的是ConversionValue
 1. <a href="https://www.appsflyer.com/glossary/skadnetwork/">SKAdNetwork (SKAN)</a>
 * Bugly
 * [Facebook](https://developers.facebook.com/docs/unity/)
-> 需要在[Facebook开发者](https://developers.facebook.com/apps/)后台创建应用;导入插件到Unity在这里不再赘述。
+> 需要在[Facebook开发者后台](https://developers.facebook.com/apps/)创建应用;导入插件到Unity在这里不再赘述。
 
 配置从Unity的`Facebook\Edit Settings`里面点开填写，`App Name`和`App Id`都很好填，和Facebook后台创建的应用对应上就行(应用的基本信息页签下)，重点是`Client Token`（应该填的是应用的高级信息页签下的值）
 
@@ -37,7 +37,9 @@ Android关闭设备调试
 adb shell setprop debug.firebase.analytics.app .none.
 ```
 
-* Google/AppStore
+* [GoogleSignIn](https://github.com/googlesamples/google-signin-unity)
+> 这里的GoogleSignIn插件指得是Google邮箱登陆，这个github仓库已经不再维护，不过从功能上来讲已经足够用了。导入插件的时候`Parse`不用勾选，否则会跟unity自带的库有冲突，到时候还得删。需要的`WebClientID`参数是在Google Cloud Project里面配置的，需要创建Web类型的Oauth2客户端。这个云项目需要在设置Google Play Game Service Project的时候Link Could Project那一步关联起来。
+
 * [AppIdSignIn](https://github.com/lupidan/apple-signin-unity/tree/master)
 
 Your app uses a third-party login service, but does not offer Sign in with Apple. Apps that use a third-party login service for account authentication need to offer Sign in with Apple to users as an equivalent option to provide the sign-in experience App Store users expect.
