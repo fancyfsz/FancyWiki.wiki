@@ -1,3 +1,6 @@
+<h3> 目标：介绍Unity手游开发中通常会接入的SDK</h3>
+<p>一般还有这些相关信息：官网地址、下载链接、开发小技巧和遇到的坑点。</p>
+
 * AIHelp
 * <a href="https://www.appsflyer.com">AppsFlyer</a>
 > AppsFlyer is a SaaS mobile marketing analytics and attribution platform.<br>
@@ -14,8 +17,12 @@ CV值指的是ConversionValue
 1. <a href="https://www.appsflyer.com/glossary/skadnetwork/">SKAdNetwork (SKAN)</a>
 * Bugly
 * [Facebook](https://developers.facebook.com/docs/unity/)
+> 需要在[Facebook开发者](https://developers.facebook.com/apps/)后台创建应用;导入插件到Unity在这里不再赘述。
+
+配置从Unity的`Facebook\Edit Settings`里面点开填写，`App Name`和`App Id`都很好填，和Facebook后台创建的应用对应上就行(应用的基本信息页签下)，重点是`Client Token`（应该填的是应用的高级信息页签下的值）
+
 * [Firebase](https://firebase.google.com/docs/unity/setup)
-> `SHA1`值的填写
+> Android app的`SHA1`值的填写，如果Google Play Console开启了签名保护机制，则你需要填写的是App signing key certificate里面的SHA-1 certificate fingerprint，而不是Upload key certificate里面的SHA-1 certificate fingerprint。这个值可以在Google Play Console的`Setup/App Signing`页签下查看。
 实时测试事件埋点，在Firebase Console的Analytics页签下的DebugView里面可以看。
 
 Android开启设备调试
