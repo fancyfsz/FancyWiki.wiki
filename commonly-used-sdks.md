@@ -40,6 +40,9 @@ adb shell setprop debug.firebase.analytics.app .none.
 * [GoogleSignIn](https://github.com/googlesamples/google-signin-unity)
 > 这里的GoogleSignIn插件指得是Google邮箱登陆，这个github仓库已经不再维护，不过从功能上来讲已经足够用了。导入插件的时候`Parse`不用勾选，否则会跟unity自带的库有冲突，到时候还得删。需要的`WebClientID`参数是在`Google Cloud Project`(后面简称GCP吧)里面配置的，需要创建Web类型的Oauth2客户端。这个云项目需要在设置Google Play Game Service Project的时候Link Cloud Project那一步关联起来。在GCP中的用户同意屏幕的配置里面去添加Testers，这里的Testers可以测试开发阶段的App的Google邮箱登陆功能。
 
+* [GooglePlayGameServices](https://github.com/playgameservices/play-games-plugin-for-unity)
+> 将Play Games Services SDK加到App里面并上传到Google Play Console之后，Play Games Services configuration的`Add the Play Games Services SDK to your APK to use the APIs`就会变~~Add the Play Games Services SDK to your APK to use the APIs~~表示该步骤已完成。`Create credentials`这个步骤的凭证添加是选择关联的GCP后台的credentials，Android类型的和Web类型的都加一下。`Add testers to your project`这个步骤添加的Testers可以测试开发阶段App的GooglePlay登陆功能以及其他Google Play服务相关的功能，比如成就。
+
 * [AppIdSignIn](https://github.com/lupidan/apple-signin-unity/tree/master)
 
 Your app uses a third-party login service, but does not offer Sign in with Apple. Apps that use a third-party login service for account authentication need to offer Sign in with Apple to users as an equivalent option to provide the sign-in experience App Store users expect.
