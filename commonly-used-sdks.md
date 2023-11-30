@@ -38,7 +38,7 @@ adb shell setprop debug.firebase.analytics.app .none.
 ```
 
 * [GoogleSignIn](https://github.com/googlesamples/google-signin-unity)
-> 这里的GoogleSignIn插件指得是Google邮箱登陆，这个github仓库已经不再维护，不过从功能上来讲已经足够用了。导入插件的时候`Parse`不用勾选，否则会跟unity自带的库有冲突，到时候还得删。需要的`WebClientID`参数是在Google Cloud Project里面配置的，需要创建Web类型的Oauth2客户端。这个云项目需要在设置Google Play Game Service Project的时候Link Could Project那一步关联起来。
+> 这里的GoogleSignIn插件指得是Google邮箱登陆，这个github仓库已经不再维护，不过从功能上来讲已经足够用了。导入插件的时候`Parse`不用勾选，否则会跟unity自带的库有冲突，到时候还得删。需要的`WebClientID`参数是在`Google Cloud Project`(后面简称GCP吧)里面配置的，需要创建Web类型的Oauth2客户端。这个云项目需要在设置Google Play Game Service Project的时候Link Cloud Project那一步关联起来。在GCP中的用户同意屏幕的配置里面去添加Testers，这里的Testers可以测试开发阶段的App的Google邮箱登陆功能。
 
 * [AppIdSignIn](https://github.com/lupidan/apple-signin-unity/tree/master)
 
