@@ -10,6 +10,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [Swift](https://github.com/fancyfsz/FancyWiki/wiki/Swift)
 * [Python](https://github.com/fancyfsz/FancyWiki/wiki/Python)
 * [Shell](https://github.com/fancyfsz/FancyWiki/wiki/Shell)
+* [Objective-C](https://github.com/fancyfsz/FancyWiki/wiki/Objective-C)
 ## Math
 * [vector](https://github.com/fancyfsz/FancyWiki/wiki/Vector)
 ## Android
