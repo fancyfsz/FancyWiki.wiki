@@ -17,6 +17,7 @@ Apple's App Tracking Transparency framework, which is used for requesting user p
 NSString *userId = [[[ASIdentifierManager sharedManager] advertisingIdentifier] UUIDString];
 ```
 - Android 广告 ID
+> 应该对应了AppsFlyer里面添加Android测试设备的AID；也可以简称GAID（Google advertising ID）
 
 Google 提供的广告编号，属于 [Google Play 服务](https://l.facebook.com/l.php?u=https%3A%2F%2Fdeveloper.android.com%2Fgoogle%2Fplay-services%2Fid.html&h=AT2lNxX13d_qEBfAFSk8msi3-uY9EekxCa77WqSRK2w43gXWH5EB0G31Ta8iCAQm9ig68Db6GaX-CEqLEV7xsiTQxzir88s4Dlmy1b0nRtoxWTmtNFME-RpdU3XmoZeS4YIlUd3dK0Wx2_s4F4-BJsG7rfA)的一部分。
 ``` java
