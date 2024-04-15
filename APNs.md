@@ -41,3 +41,13 @@ openssl s_client -connect gateway.sandbox.push.apple.com:2195 -cert cert.pem -ke
 ```
 
 https://juejin.cn/post/6844903893592178696
+
+如果遇到以下的报错
+```
+009010D701000000:error:0308010C:digital envelope routines:inner_evp_generic_fetch:unsupported:crypto/evp/evp_fetch.c:341:Global default library context, Algorithm (RC2-40-CBC : 0), Properties ()
+```
+
+解决方案可以是添加一个<b>-legacy</b>参数，详见下文
+
+
+https://www.iclarified.com/92617/how-to-fix-error-0308010c-digital-envelope-routines-unsupported
