@@ -35,6 +35,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [connnect-mumu](https://github.com/fancyfsz/FancyWiki/wiki/connect-MuMu-on-Windows)
 * [NU issues](https://github.com/fancyfsz/FancyWiki/wiki/NU-issues)
 * [nuget](https://github.com/fancyfsz/FancyWiki/wiki/nuget)
+* [frida & camille](https://github.com/fancyfsz/FancyWiki/wiki/frida-with-camille)
 ## MacOS
 * [Security&Privacy](https://github.com/fancyfsz/FancyWiki/wiki/MacOS[Security&Privacy])
 * [ssh-key](https://github.com/fancyfsz/FancyWiki/wiki/How-to-add-ssh-key)
