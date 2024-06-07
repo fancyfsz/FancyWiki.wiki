@@ -16,13 +16,13 @@ at com.unity3d.player.UnityPlayer$e.run(null:20)
 1.主动的代码调用
 
 比如java层的
-```
+```java
 Settings.Secure.getString(
                 activity.getApplicationContext().getContentResolver(),
                 Settings.Secure.ANDROID_ID);
 ```
 比如c#层的
-```
+```c#
 SystemInfo.deviceUniqueIdentifier
 ```
 
@@ -44,17 +44,17 @@ SystemInfo.deviceUniqueIdentifier
 
 2. 使用pip安装frida和frida-tools
 
-   ```
+   ```shell
    pip install frida
    ```
 
-   ```
+   ```shell
    pip install frida-tools
    ```
 
    使用pip list检查已安装的package的version
 
-   ```
+   ```shell
    pip list | find "frida"
    ```
 
@@ -64,7 +64,7 @@ SystemInfo.deviceUniqueIdentifier
 
    点击frida-server-15.2.2-android-x86_64.xz进行下载（15.2.2是版本号，需要选择和前面安装的frida一致的版本，x86_64是模拟器的架构（在模拟器的设置界面查看））
 
-   ```
+   ```shell
    adb connect 127.0.0.1:7555
    adb devices
    adb push 你的frida-server文件 /data/local/tmp
@@ -82,7 +82,7 @@ SystemInfo.deviceUniqueIdentifier
 
    git clone 完工程后，进入工程根目录
 
-   ```
+   ```shell
    python camille.py com.test.demo(这里填你要测试的App的bundle id)
    ```
 
@@ -92,7 +92,7 @@ SystemInfo.deviceUniqueIdentifier
 
    解决安装cv2
 
-   ```
+   ```shell
    pip install opencv-python
    ```
 
