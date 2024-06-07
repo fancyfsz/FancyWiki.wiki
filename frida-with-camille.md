@@ -37,3 +37,63 @@ SystemInfo.deviceUniqueIdentifier
 作为开发者，肯定不能依赖于每次修改完直接送审去检测是否还有问题，因此搭建一个自检环境是很有必要的事情。
 
 以下已`Windows系统+MuMu模拟器`为开发环境为例，详解如何搭建自检环境
+
+1. 配置python3
+
+   在[python官网](www.python.org)下载并安装对应的版本即可，在安装界面勾选上`Add Python to PATH`(好处是勾上会自动配置环境变量，就无需我们手动配置了)
+
+2. 使用pip安装frida和frida-tools
+
+   ```
+   pip install frida
+   ```
+
+   ```
+   pip install frida-tools
+   ```
+
+   使用pip list检查已安装的package的version
+
+   ```
+   pip list | find "frida"
+   ```
+
+   
+
+3. 安装[frida-server](https://github.com/frida/frida/releases/)
+
+   点击frida-server-15.2.2-android-x86_64.xz进行下载（15.2.2是版本号，需要选择和前面安装的frida一致的版本，x86_64是模拟器的架构（在模拟器的设置界面查看））
+
+   ```
+   adb connect 127.0.0.1:7555
+   adb devices
+   adb push 你的frida-server文件 /data/local/tmp
+   su
+   cd /data/local/tmp
+   chmod +x 你的frida-server文件
+   ./你的frida-server文件
+   ```
+
+   以上frida的环境就搭建完毕了。如果输入`su`的时候报错找不到该命令，说明模拟器的root权限没有打开， 在模拟器的设置里面去开启即可。
+
+   
+
+4. [camille](https://github.com/zhengjim/camille)安装
+
+   git clone 完工程后，进入工程根目录
+
+   ```
+   python camille.py com.test.demo(这里填你要测试的App的bundle id)
+   ```
+
+   可能会有一些报错，都是跟python脚本要用的库没有安装导致。
+
+   比如`ModuleNotFoundError:No module named 'cv2'`
+
+   解决安装cv2
+
+   ```
+   pip install opencv-python
+   ```
+
+   
