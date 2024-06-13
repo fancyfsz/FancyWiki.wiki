@@ -58,6 +58,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [git diff --name-only --cached](https://github.com/fancyfsz/FancyWiki/wiki/GitDiffNameOnlyCached)
 * [git show --name-only <commit-hash>](https://github.com/fancyfsz/FancyWiki/wiki/GitShowNameOnlyCommitId)
 * [git diff branchA branchB --stat](https://github.com/fancyfsz/FancyWiki/wiki/GitCompareBranches)
+* [git author](https://github.com/fancyfsz/FancyWiki/wiki/GitAuthor)
 ## Jenkins
 * [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
 ## SDK
