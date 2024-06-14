@@ -7,4 +7,5 @@ https://searchengineland.com/smx-advanced-recap-advanced-google-app-deep-linking
 关于HOW的<br>
 https://developer.android.com/training/app-links <br>
 https://developer.apple.com/ios/universal-links/ <br>
+https://developer.apple.com/documentation/xcode/supporting-associated-domains <br>
 https://abhimuralidharan.medium.com/universal-links-in-ios-79c4ee038272 <br>
