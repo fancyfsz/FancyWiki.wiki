@@ -10,7 +10,7 @@ Host gitHub.com
 	IdentityFile ~/.ssh/id_ed25519
 ```
 
-`ssh-add --apple-use-keychain ~/.ssh/id_ed25519` or `ssh-add -K ~/.ssh/id_ed25519`
+`ssh-add --apple-use-keychain ~/.ssh/id_ed25519` or `ssh-add -K ~/.ssh/id_ed25519`(prior to Monterey (12.0))
 
 `pbcopy < ~/.ssh/id_ed25519.pub`
 
