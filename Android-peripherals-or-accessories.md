@@ -10,3 +10,6 @@ JDK<br>
 https://www.oracle.com/hk/java/technologies/downloads/<br>
 https://www.oracle.com/hk/java/technologies/downloads/archive/
 > 使用`/usr/libexec/java_home -V`查看当前系统可用的 JDK 版本和路径;当前生效的 JDK 版本会以 "选中"（选定）标记显示。打开终端的配置文件（例如，.bash_profile 或 .zshrc）。查看当前使用的终端，使用`echo $SHELL`。在配置文件中添加或修改 JAVA_HOME 环境变量，并将其值设置为你复制的 JDK 完整路径。比如export JAVA_HOME=/Library/Java/JavaVirtualMachines/jdk1.8.0_302.jdk/Contents/Home
+
+GRADLE<br>
+https://gradle.org/releases/
