@@ -4,3 +4,8 @@ After upgrading the macOS system, the option to allow downloading apps from any 
 ```
 sudo spctl --master-disable
 ```
+
+将隐藏的文件夹显示出来(执行以下命令后重启Finder即可)：
+```
+defaults write com.apple.finder AppleShowAllFiles -bool true
+```
