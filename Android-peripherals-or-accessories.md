@@ -1,3 +1,6 @@
+Android Version与API level对应关系<br>
+https://source.android.com/docs/setup/reference/build-numbers
+
 NDK<br>
 https://developer.android.com/ndk/downloads<br>
 https://github.com/android/ndk/wiki/Unsupported-Downloads
