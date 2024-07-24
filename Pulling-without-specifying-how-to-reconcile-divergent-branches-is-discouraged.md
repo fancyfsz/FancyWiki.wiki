@@ -1,4 +1,5 @@
 1. This is the default behaviour. Pull is fast-forwarded if possible, otherwise it's merged.
+
 	(默认行为，尽量以快进式拉取，否则被合并)
 
 ```shell
