@@ -1,5 +1,18 @@
-`git config --global user.name "Your Name"`<br>
-`git config --global user.email "Youremail@example.com"`<br>
+配置用户名
 
-check your global git configuration<br>
-`git config --global --list`
+```shell
+git config --global user.name "Your Name"
+```
+
+配置邮箱
+
+```shell
+git config --global user.email "Youremail@example.com"
+```
+
+查看全局git配置
+
+```shell
+git config --global --list
+```
+
