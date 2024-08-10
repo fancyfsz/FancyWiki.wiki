@@ -1,6 +1,118 @@
 Android Version与API level对应关系<br>
 https://source.android.com/docs/setup/reference/build-numbers
 
+```java
+public static class VERSION_CODES {
+    // Magic version number for a current development build, which has
+    // not yet turned into an official release.
+    public static final int CUR_DEVELOPMENT = 10000;
+
+    // The original, first, version of Android. Yay!
+    public static final int BASE = 1;
+
+    // First Android update.
+    public static final int BASE_1_1 = 2;
+
+    // Android 1.5
+    public static final int CUPCAKE = 3;
+
+    // Android 1.6
+    public static final int DONUT = 4;
+
+    // Android 2.0
+    public static final int ECLAIR = 5;
+
+    // Android 2.0.1
+    public static final int ECLAIR_0_1 = 6;
+
+    // Android 2.1
+    public static final int ECLAIR_MR1 = 7;
+
+    // Android 2.2
+    public static final int FROYO = 8;
+
+    // Android 2.3 - 2.3.2
+    public static final int GINGERBREAD = 9;
+
+    // Android 2.3.3 - 2.3.7
+    public static final int GINGERBREAD_MR1 = 10;
+
+    // Android 3.0
+    public static final int HONEYCOMB = 11;
+
+    // Android 3.1
+    public static final int HONEYCOMB_MR1 = 12;
+
+    // Android 3.2
+    public static final int HONEYCOMB_MR2 = 13;
+
+    // Android 4.0 - 4.0.2
+    public static final int ICE_CREAM_SANDWICH = 14;
+
+    // Android 4.0.3 - 4.0.4
+    public static final int ICE_CREAM_SANDWICH_MR1 = 15;
+
+    // Android 4.1 - 4.1.1
+    public static final int JELLY_BEAN = 16;
+
+    // Android 4.2 - 4.2.2
+    public static final int JELLY_BEAN_MR1 = 17;
+
+    // Android 4.3
+    public static final int JELLY_BEAN_MR2 = 18;
+
+    // Android 4.4 - 4.4.4
+    public static final int KITKAT = 19;
+
+    // Android 4.4W - KitKat for Wearables
+    public static final int KITKAT_WATCH = 20;
+
+    // Android 5.0
+    public static final int LOLLIPOP = 21;
+
+    // Android 5.1
+    public static final int LOLLIPOP_MR1 = 22;
+
+    // Android 6.0
+    public static final int M = 23;
+
+    // Android 7.0
+    public static final int NOUGAT = 24;
+
+    // Android 7.1
+    public static final int NOUGAT_MR1 = 25;
+
+    // Android 8.0
+    public static final int O = 26;
+
+    // Android 8.1
+    public static final int O_MR1 = 27;
+
+    // Android 9
+    public static final int P = 28;
+
+    // Android 10
+    public static final int Q = 29;
+
+    // Android 11
+    public static final int R = 30;
+
+    // Android 12
+    public static final int S = 31;
+
+    // Android 12L
+    public static final int S_V2 = 32;
+
+    // Android 13
+    public static final int TIRAMISU = 33;
+
+    // Android 14 (Placeholder for future version)
+    public static final int UPSIDE_DOWN_CAKE = 34;
+}
+```
+
+
+
 NDK<br>
 https://developer.android.com/ndk/downloads<br>
 https://github.com/android/ndk/wiki/Unsupported-Downloads
