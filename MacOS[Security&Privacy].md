@@ -9,3 +9,8 @@ sudo spctl --master-disable
 ```
 defaults write com.apple.finder AppleShowAllFiles -bool true
 ```
+
+重启Finder可以使用命令行
+```
+killall Finder
+```
