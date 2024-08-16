@@ -20,13 +20,17 @@ echo "Filename,Author" > $output_file
 # 遍历每个文件
 for file in $files
 do
-  # 获取文件的第一次提交的哈希值和作者
-  commit_hash=$(git log --diff-filter=A --pretty=format:"%H" -- $file | tail -1)
-  author=$(git show -s --format="%an" $commit_hash)
-  
-  # 将结果写入CSV文件
-  echo "\"$file\",\"$author\"" >> $output_file
+  # 过滤掉 .meta 文件
+  if [[ $file != *.meta ]]; then
+    # 获取文件的第一次提交的哈希值和作者
+    commit_hash=$(git log --diff-filter=A --pretty=format:"%H" -- $file | tail -1)
+    author=$(git show -s --format="%an" $commit_hash)
+    
+    # 将结果写入CSV文件
+    echo "\"$file\",\"$author\"" >> $output_file
+  fi
 done
 
 echo "Results have been saved to $output_file"
+
 ```
