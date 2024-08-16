@@ -4,7 +4,7 @@ git log --pretty='%aN' | sort | uniq -c | sort -k1 -n -r
 ```
 
 查询某个目录下的初始化提交作者
-```
+```bash
 #!/bin/bash
 
 # 设置你想要统计的目录路径
