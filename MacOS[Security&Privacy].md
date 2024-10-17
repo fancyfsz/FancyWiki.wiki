@@ -15,5 +15,5 @@ defaults write com.apple.finder AppleShowAllFiles -bool true
 killall Finder
 ```
 
-启动台不见了怎么办
+启动台不见了怎么办 <br>
 从Finder的应用程序里面找到`启动台`长按将其拖动到程序坞即可
