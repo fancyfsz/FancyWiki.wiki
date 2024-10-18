@@ -132,3 +132,6 @@ https://gradle.org/releases/
 Android文件传输<br>
 Mac连接Android真机，提示"此电脑不能读取您插入的磁盘" <br>
 解决：安装一个[Android File Transfer](https://dl.google.com/dl/androidjumper/mtp/current/AndroidFileTransfer.dmg)
+
+BundleTool (安装aab的工具)<br>
+https://github.com/google/bundletool/releases
