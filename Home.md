@@ -38,7 +38,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 * [nuget](https://github.com/fancyfsz/FancyWiki/wiki/nuget)
 * [frida & camille](https://github.com/fancyfsz/FancyWiki/wiki/frida-with-camille)
 ## macOS
-* [Security&Privacy](https://github.com/fancyfsz/FancyWiki/wiki/MacOS[Security&Privacy])
+* [Security&Privacy](https://github.com/fancyfsz/FancyWiki/wiki/macOS[Security&Privacy])
 * [ssh-key](https://github.com/fancyfsz/FancyWiki/wiki/How-to-add-ssh-key)
 * [sshd-keygen-wrapper](https://github.com/fancyfsz/FancyWiki/wiki/fix-operation-not-permitted)
 ## Unity
