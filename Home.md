@@ -64,6 +64,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 ## Jenkins
 * [access_keychain](https://github.com/fancyfsz/FancyWiki/wiki/Access-Keychain-From-CI)
 * [git plugin](https://github.com/fancyfsz/FancyWiki/wiki/Jenkins-Git-Plugin)
+* [integrate with ssh](https://github.com/fancyfsz/FancyWiki/wiki/Jenkins-Integrate-With-SSH)
 ## SDK
 * [GameFramework](https://github.com/fancyfsz/FancyWiki/wiki/GameFramework)
 * [commonly used](https://github.com/fancyfsz/FancyWiki/wiki/commonly-used-sdks)
