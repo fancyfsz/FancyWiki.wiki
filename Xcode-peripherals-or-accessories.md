@@ -21,6 +21,16 @@ SwiftFormat 参考链接：https://juejin.cn/post/7019111525759582215
 XCFormat 参考链接：https://juejin.cn/post/6844904068733894670<br>
 `Xcode -> Xcode Extensions` find XCFormat then install it.
 
+clang-format 参考链接：https://www.515code.com/posts/yp0k4y6g/
+```
+# 安装clang-format
+brew install clang-format
+# 查看安装的版本
+clang-format --version
+# 查看安装位置
+whereis clang-format
+```
+
 Invalid code signature problem<br>
 Settings -> General -> Device Management and "trust" yourself as developer.<br>
 
