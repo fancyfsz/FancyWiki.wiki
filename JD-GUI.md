@@ -1,4 +1,4 @@
-https://www.cnblogs.com/Retired-lad/p/17854014.html
+https://www.cnblogs.com/Retired-lad/p/17854014.html <br>
 
 1. [下载JD-GUI](https://jd-gui.apponic.com/mac/)
 2. 安装即可 <br>
@@ -13,6 +13,9 @@ Make sure you install the required Java version.
 3. 解决 <br>
 右键点击JD-GUI, 点击显示包内容 <br>
 进入 `Contents/MacOS` 文件夹，打开 `universalJavaApplicationStub.sh` 文件，用https://raw.githubusercontent.com/tofi86/universalJavaApplicationStub/master/src/universalJavaApplicationStub 里面的内容进行替换
+
+用步骤3解决以后，最近发现又打不开jd-gui了，找到 https://github.com/java-decompiler/jd-gui/issues/332 这篇issue <br>
+其中有条建议是把 `export JAVA_HOME=$(/usr/libexec/java_home -v11)` 加到 `universalJavaApplicationStub.sh` 的最前面，试了一下有效。
 
 ```
 #!/bin/bash
