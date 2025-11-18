@@ -18,3 +18,9 @@ gradle打包可能会遇到的问题列表 <br>
 ```shell
 find ~/.gradle -type f -name "*.lock" -delete
 ```
+
+2.针对没有网络环境的打包机，可以把`gradle-wrapper.properties`文件里面的`distributionUrl`设置为本地路径
+
+以Windows机器为例
+
+`distributionUrl=file:///C:/Tools/gradle-6.7.1-all.zip`
