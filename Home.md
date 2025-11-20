@@ -72,6 +72,7 @@ This is my personal wiki guide, aimed at reducing cognitive load and providing q
 ## Tools
 * [ILSpy](https://github.com/fancyfsz/FancyWiki/wiki/ILSpy)
 * [JD-GUI](https://github.com/fancyfsz/FancyWiki/wiki/JD-GUI)
+* [HexDump](https://github.com/fancyfsz/FancyWiki/wiki/HexDump)
 ## DevOps
 * [introduction](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-intro)
 * [accessories](https://github.com/fancyfsz/FancyWiki/wiki/DevOps-peripherals-or-accessories)
